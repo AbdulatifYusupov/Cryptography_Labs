@@ -53,21 +53,6 @@ Install the required dependency with:
 ```bash
 pip install pycryptodome
 ```
-
-## Usage
-
-1. Clone the repository.
-2. Open the Jupyter notebooks in JupyterLab or Jupyter Notebook.
-3. Run the cells in order to reproduce the laboratory work.
-4. For the Python script, execute it directly with Python:
-
-```bash
-python Lab2_Vigenere_Shift_Yusupov_A.py
-```
-
-## Author
-
-Abdulatif Yusupov
 Cybersecurity Engineering
 
 ## Note
