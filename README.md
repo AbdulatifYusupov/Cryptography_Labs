@@ -4,7 +4,7 @@ University cryptography laboratory works — classical and modern algorithms, cr
 
 **Author:** Abdulatif Yusupov  
 **Direction:** Cybersecurity Engineering  
-**Repos:** Fergana State Technical University → UPJS (Košice, Slovakia)
+**Universities:** Fergana State Technical University → UPJS (Košice, Slovakia)
 
 ---
 
@@ -22,6 +22,7 @@ This repository contains implementations and analysis of cryptographic algorithm
 | `Lab4_Cryptography_Yusupov_A.ipynb` | Stream & block cipher validation (RC4, ChaCha20, ChaCha20-Poly1305, DES) + avalanche effect |
 | `Lab5_Cryptography_Yusupov_A.ipynb` | Padding schemes, mode-of-operation analysis (ECB/CBC/CFB/OFB/CTR), AEAD (AES-GCM, CCM, EAX, SIV) |
 | `Lab7_Cryptography_Yusupov_A.ipynb` | RSA decryption + Shamir's three-pass protocol |
+| `Lab8_Cryptography_Yusupov_A.ipynb` | Finding generator of ℤ*ₚ, ElGamal encryption/decryption, elliptic curve order computation |
 
 ## Topics covered
 
@@ -36,11 +37,14 @@ This repository contains implementations and analysis of cryptographic algorithm
 - Block cipher modes of operation
 - Authenticated Encryption with Associated Data (AEAD)
 - RSA and Shamir three-pass protocol
+- Discrete logarithm / generator finding in ℤ*ₚ
+- ElGamal public-key encryption
+- Elliptic curve point counting (order of Eₚ(a, b))
 
 ## Requirements
 
 ```bash
-pip install pycryptodome
+pip install pycryptodome sympy
 ```
 
 - Python 3.x
